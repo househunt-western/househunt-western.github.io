@@ -376,6 +376,11 @@
   "precision": "house"
  },
  "144 victoria": null,
+ "145 central ave": {
+  "lat": 42.9896148,
+  "lng": -81.2535485,
+  "precision": "house"
+ },
  "145 empress ave": {
   "lat": 42.9897898,
   "lng": -81.2671575,
@@ -637,6 +642,11 @@
  "174 john st": {
   "lat": 42.9914507,
   "lng": -81.2529929,
+  "precision": "house"
+ },
+ "175 woodward ave london on n6h 2h4": {
+  "lat": 42.9891045,
+  "lng": -81.2708407,
   "precision": "house"
  },
  "177 st. george": {
@@ -1413,6 +1423,11 @@
   "lat": 42.9910379,
   "lng": -81.2612029,
   "precision": "street"
+ },
+ "53 heathcote ave": {
+  "lat": 42.9993716,
+  "lng": -81.2958769,
+  "precision": "house"
  },
  "534 cheapside street": {
   "lat": 43.005289,
