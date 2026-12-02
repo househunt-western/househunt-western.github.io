@@ -417,6 +417,11 @@
   "lng": -81.2559092,
   "precision": "house"
  },
+ "148 mill street": {
+  "lat": 42.9920085,
+  "lng": -81.2547807,
+  "precision": "house"
+ },
  "148 wharncliffe rd north": {
   "lat": 42.987849,
   "lng": -81.263186,
@@ -471,6 +476,11 @@
  "1532 western road": {
   "lat": 43.0175313,
   "lng": -81.2776559,
+  "precision": "house"
+ },
+ "154 broughdale ave": {
+  "lat": 43.0071423,
+  "lng": -81.2633485,
   "precision": "house"
  },
  "154 john st": {
@@ -622,6 +632,11 @@
  "171 john street": {
   "lat": 42.9912087,
   "lng": -81.2531865,
+  "precision": "house"
+ },
+ "172 chesham place": {
+  "lat": 42.9974072,
+  "lng": -81.2895345,
   "precision": "house"
  },
  "172 john st": {
@@ -825,6 +840,11 @@
   "lng": -81.2556698,
   "precision": "house"
  },
+ "202 sydenham": {
+  "lat": 42.9963613,
+  "lng": -81.2546968,
+  "precision": "house"
+ },
  "206 rathowen street": {
   "lat": 42.9895372,
   "lng": -81.2675168,
@@ -853,6 +873,11 @@
  "214 raymond": {
   "lat": 43.012782,
   "lng": -81.2635835,
+  "precision": "house"
+ },
+ "214 university crescent": {
+  "lat": 43.0095852,
+  "lng": -81.2599167,
   "precision": "house"
  },
  "214 wharncliffe rd north, london": {
@@ -904,6 +929,11 @@
  "223 bernard ave.": {
   "lat": 43.011927,
   "lng": -81.2627068,
+  "precision": "house"
+ },
+ "223 st george street": {
+  "lat": 42.9968289,
+  "lng": -81.2565261,
   "precision": "house"
  },
  "223 st. george st": {
@@ -1128,6 +1158,7 @@
   "lng": -81.246773,
   "precision": "house"
  },
+ "3 blanchard crescent, london, on, canada": null,
  "3 stirrup court": null,
  "30 chapman court": {
   "lat": 42.9937101,
@@ -1337,6 +1368,11 @@
  "422 castlegrove blvd": {
   "lat": 42.994297,
   "lng": -81.2924304,
+  "precision": "house"
+ },
+ "425 rippleton place": {
+  "lat": 42.994771,
+  "lng": -81.293831,
   "precision": "house"
  },
  "427 coombs avenue": {
@@ -1862,6 +1898,11 @@
   "lng": -81.270681,
   "precision": "house"
  },
+ "98 orkney place": {
+  "lat": 43.020229,
+  "lng": -81.265183,
+  "precision": "house"
+ },
  "98 paperbirch crescent": {
   "lat": 42.9942264,
   "lng": -81.2953236,
@@ -1905,6 +1946,11 @@
  "oxford street west & wharncliffe road north": null,
  "paul street & wharncliffe road north": null,
  "rollscourt gardens & castlegrove blvd": null,
+ "sarnia rd &wonderland rd n": {
+  "lat": 42.9960488,
+  "lng": -81.2988611,
+  "precision": "street"
+ },
  "sarnia road & western road": {
   "lat": 43.001195,
   "lng": -81.2765297,
