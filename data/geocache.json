@@ -320,6 +320,11 @@
   "lng": -81.2539598,
   "precision": "street"
  },
+ "135 broughdale ave.": {
+  "lat": 43.0086985,
+  "lng": -81.2589092,
+  "precision": "street"
+ },
  "136 | mill street": {
   "lat": 42.9918748,
   "lng": -81.2552545,
@@ -577,6 +582,11 @@
  "161 oxford street w": {
   "lat": 42.9903683,
   "lng": -81.2709702,
+  "precision": "house"
+ },
+ "162 hyman": {
+  "lat": 42.9912618,
+  "lng": -81.2518572,
   "precision": "house"
  },
  "1624 louise boulevard": {
@@ -890,6 +900,7 @@
   "lng": -81.2676971,
   "precision": "house"
  },
+ "216 university": null,
  "217 castlegrove blvd.": {
   "lat": 42.9947968,
   "lng": -81.2852821,
@@ -920,6 +931,11 @@
   "lng": -81.2613606,
   "precision": "house"
  },
+ "221 st. george": {
+  "lat": 42.9964181,
+  "lng": -81.2563137,
+  "precision": "house"
+ },
  "222 rathowen st": {
   "lat": 42.9902951,
   "lng": -81.2679036,
@@ -944,6 +960,11 @@
  "223 sunnyside dr": {
   "lat": 43.0229418,
   "lng": -81.264516,
+  "precision": "house"
+ },
+ "223 university cres": {
+  "lat": 43.009684,
+  "lng": -81.259184,
   "precision": "house"
  },
  "224 rathnally st": {
@@ -1180,6 +1201,11 @@
   "lng": -81.255264,
   "precision": "house"
  },
+ "301 central ave": {
+  "lat": 42.9910899,
+  "lng": -81.2474106,
+  "precision": "house"
+ },
  "302 wharncliffe": {
   "lat": 42.9937026,
   "lng": -81.2659312,
@@ -1363,6 +1389,11 @@
  "41 edgar drive": {
   "lat": 42.9952124,
   "lng": -81.2816928,
+  "precision": "house"
+ },
+ "415 oxford st e": {
+  "lat": 43.0047324,
+  "lng": -81.2269543,
   "precision": "house"
  },
  "422 castlegrove blvd": {
@@ -1718,6 +1749,11 @@
  "733 wellington street": {
   "lat": 42.9959208,
   "lng": -81.2510384,
+  "precision": "house"
+ },
+ "752 william street": {
+  "lat": 42.99902,
+  "lng": -81.239662,
   "precision": "house"
  },
  "76 gunn st": {
