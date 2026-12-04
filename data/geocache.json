@@ -29,6 +29,11 @@
   "lng": -81.2627134,
   "precision": "house"
  },
+ "101 wharncliffe rd north": {
+  "lat": 42.985361,
+  "lng": -81.2627134,
+  "precision": "house"
+ },
  "103 paul street": {
   "lat": 42.9888617,
   "lng": -81.264044,
@@ -365,6 +370,11 @@
   "lng": -81.266898,
   "precision": "house"
  },
+ "144 mill street": {
+  "lat": 42.9919639,
+  "lng": -81.2549386,
+  "precision": "house"
+ },
  "144 oxford street west": {
   "lat": 42.9905177,
   "lng": -81.2694424,
@@ -430,6 +440,11 @@
  "148 wharncliffe rd north": {
   "lat": 42.987849,
   "lng": -81.263186,
+  "precision": "house"
+ },
+ "149 john street": {
+  "lat": 42.9909393,
+  "lng": -81.2541368,
   "precision": "house"
  },
  "15 shavian": {
@@ -992,6 +1007,11 @@
   "lng": -81.2534046,
   "precision": "house"
  },
+ "23 barrington ave": {
+  "lat": 42.9876916,
+  "lng": -81.2645151,
+  "precision": "house"
+ },
  "23 barrington avenue": {
   "lat": 42.9876916,
   "lng": -81.2645151,
@@ -1326,6 +1346,11 @@
   "lng": -81.2668753,
   "precision": "house"
  },
+ "36 essex street": {
+  "lat": 42.9949177,
+  "lng": -81.268645,
+  "precision": "house"
+ },
  "36 essex street, london on n6g 1b2": {
   "lat": 42.9949177,
   "lng": -81.268645,
@@ -1454,6 +1479,11 @@
  "5 renwick avenue": {
   "lat": 43.0030992,
   "lng": -81.253151,
+  "precision": "house"
+ },
+ "5 st george street": {
+  "lat": 42.9904451,
+  "lng": -81.2534266,
   "precision": "house"
  },
  "5 summit ave": {
