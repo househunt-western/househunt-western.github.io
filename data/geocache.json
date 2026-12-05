@@ -554,6 +554,11 @@
   "lng": -81.278558,
   "precision": "house"
  },
+ "1576 richmond": {
+  "lat": 43.021191,
+  "lng": -81.279549,
+  "precision": "house"
+ },
  "158 hyman street": {
   "lat": 42.9911722,
   "lng": -81.2521028,
@@ -1494,6 +1499,11 @@
  "50 chapman court": {
   "lat": 42.9938437,
   "lng": -81.3009525,
+  "precision": "house"
+ },
+ "50 essex": {
+  "lat": 42.9946033,
+  "lng": -81.2697126,
   "precision": "house"
  },
  "51 st. george street": {
