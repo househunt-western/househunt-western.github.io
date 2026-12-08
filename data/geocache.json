@@ -265,6 +265,11 @@
   "lng": -81.2704392,
   "precision": "house"
  },
+ "1261 limberlost road": {
+  "lat": 43.0009855,
+  "lng": -81.3091959,
+  "precision": "house"
+ },
  "127 mill street": {
   "lat": 42.991564,
   "lng": -81.2556902,
@@ -345,10 +350,20 @@
   "lng": -81.2629352,
   "precision": "house"
  },
+ "138 huron street": {
+  "lat": 43.005607,
+  "lng": -81.264528,
+  "precision": "house"
+ },
  "139 mill street": {
   "lat": 42.9917172,
   "lng": -81.2551479,
   "precision": "house"
+ },
+ "14 chapman crt": {
+  "lat": 42.9937101,
+  "lng": -81.3005892,
+  "precision": "street"
  },
  "14 heathcote ave": {
   "lat": 42.9980955,
@@ -840,6 +855,11 @@
   "lng": -81.2670173,
   "precision": "house"
  },
+ "20 chapman court": {
+  "lat": 42.9937101,
+  "lng": -81.3005892,
+  "precision": "street"
+ },
  "20 rollscourt gardens": {
   "lat": 42.9951532,
   "lng": -81.2909053,
@@ -1265,6 +1285,11 @@
   "lat": 42.9937026,
   "lng": -81.2659312,
   "precision": "house"
+ },
+ "303 callaway road": {
+  "lat": 43.0367851,
+  "lng": -81.2987953,
+  "precision": "street"
  },
  "307 fanshawe park rd e": {
   "lat": 43.030145,
@@ -1706,6 +1731,11 @@
   "lng": -81.300498,
   "precision": "house"
  },
+ "65 cartwright st": {
+  "lat": 42.9912411,
+  "lng": -81.240889,
+  "precision": "house"
+ },
  "652 talbot": {
   "lat": 42.9904984,
   "lng": -81.2555247,
@@ -1742,6 +1772,11 @@
   "precision": "house"
  },
  "695 richmond street": {
+  "lat": 42.9934495,
+  "lng": -81.2527159,
+  "precision": "house"
+ },
+ "695 richmond street, london": {
   "lat": 42.9934495,
   "lng": -81.2527159,
   "precision": "house"
@@ -1821,6 +1856,11 @@
   "lng": -81.239662,
   "precision": "house"
  },
+ "76 essex st": {
+  "lat": 42.9940402,
+  "lng": -81.271625,
+  "precision": "house"
+ },
  "76 gunn st": {
   "lat": 42.9957332,
   "lng": -81.2635721,
@@ -1894,6 +1934,11 @@
  },
  "830 talbot street (main)": null,
  "830 talbot street (upper)": null,
+ "84 wilson ave": {
+  "lat": 42.9858338,
+  "lng": -81.2603707,
+  "precision": "house"
+ },
  "84 wilson avenue": {
   "lat": 42.9858338,
   "lng": -81.2603707,
