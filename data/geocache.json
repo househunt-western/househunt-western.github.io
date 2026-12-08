@@ -179,6 +179,11 @@
   "lng": -81.2638747,
   "precision": "house"
  },
+ "1144 richmond st": {
+  "lat": 43.0086495,
+  "lng": -81.260624,
+  "precision": "house"
+ },
  "1148 richmond street": {
   "lat": 43.0088047,
   "lng": -81.2607867,
@@ -345,6 +350,11 @@
   "lng": -81.2551479,
   "precision": "house"
  },
+ "14 heathcote ave": {
+  "lat": 42.9980955,
+  "lng": -81.2940342,
+  "precision": "house"
+ },
  "140 huron": {
   "lat": 43.0056576,
   "lng": -81.2643404,
@@ -471,6 +481,11 @@
  "1511 richmond st": {
   "lat": 43.017094,
   "lng": -81.273715,
+  "precision": "house"
+ },
+ "1519 richmond street": {
+  "lat": 43.018028,
+  "lng": -81.275354,
   "precision": "house"
  },
  "152 john st": {
@@ -885,6 +900,11 @@
   "lng": -81.263559,
   "precision": "house"
  },
+ "210 raymond ave": {
+  "lat": 43.0125645,
+  "lng": -81.2640182,
+  "precision": "house"
+ },
  "212 university cres.": {
   "lat": 43.0095624,
   "lng": -81.2600593,
@@ -1005,6 +1025,11 @@
  "227 bernard ave": {
   "lat": 43.012033,
   "lng": -81.2624938,
+  "precision": "house"
+ },
+ "229 riverside dr": {
+  "lat": 42.9830266,
+  "lng": -81.2701002,
   "precision": "house"
  },
  "23 alma st.": {
