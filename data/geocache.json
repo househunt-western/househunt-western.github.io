@@ -34,6 +34,11 @@
   "lng": -81.2627134,
   "precision": "house"
  },
+ "102 empress ave.": {
+  "lat": 42.9903212,
+  "lng": -81.2645316,
+  "precision": "house"
+ },
  "103 paul street": {
   "lat": 42.9888617,
   "lng": -81.264044,
@@ -52,6 +57,11 @@
  "1035 brough street": {
   "lat": 43.0083897,
   "lng": -81.2588047,
+  "precision": "house"
+ },
+ "1035 richmond st": {
+  "lat": 43.0032456,
+  "lng": -81.257362,
   "precision": "house"
  },
  "1037 richmond street": {
@@ -275,6 +285,11 @@
   "lng": -81.2556902,
   "precision": "house"
  },
+ "128 woodward ave": {
+  "lat": 42.9877414,
+  "lng": -81.2704929,
+  "precision": "house"
+ },
  "128b wharncliffe": {
   "lat": 42.9818877,
   "lng": -81.262607,
@@ -353,6 +368,11 @@
  "138 huron street": {
   "lat": 43.005607,
   "lng": -81.264528,
+  "precision": "house"
+ },
+ "138 paul st": {
+  "lat": 42.9882784,
+  "lng": -81.2654071,
   "precision": "house"
  },
  "139 mill street": {
@@ -1416,6 +1436,11 @@
   "lng": -81.268645,
   "precision": "house"
  },
+ "361 hollywood cres": {
+  "lat": 42.9952394,
+  "lng": -81.2708919,
+  "precision": "house"
+ },
  "373 wharncliffe": {
   "lat": 42.9647466,
   "lng": -81.261608,
@@ -1434,6 +1459,11 @@
  "38 beaufort st": {
   "lat": 42.9955081,
   "lng": -81.2648311,
+  "precision": "house"
+ },
+ "392 dufferin ave.": {
+  "lat": 42.9890464,
+  "lng": -81.2416697,
   "precision": "house"
  },
  "4-15 shavian": {
