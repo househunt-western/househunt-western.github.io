@@ -1366,6 +1366,11 @@
   "lng": -81.2708565,
   "precision": "house"
  },
+ "337 wharncliffe rd n": {
+  "lat": 42.9953369,
+  "lng": -81.2664783,
+  "precision": "house"
+ },
  "339 fleming drive": {
   "lat": 43.0173787,
   "lng": -81.1950661,
@@ -1841,6 +1846,11 @@
   "lng": -81.2524918,
   "precision": "house"
  },
+ "71 blackfriars st.": {
+  "lat": 42.9894637,
+  "lng": -81.2619917,
+  "precision": "house"
+ },
  "718 talbot": {
   "lat": 42.9924113,
   "lng": -81.2564886,
@@ -2121,6 +2131,7 @@
  "oxford st&colborne st": null,
  "oxford street west & wharncliffe road north": null,
  "paul street & wharncliffe road north": null,
+ "richmond st at cheapside st": null,
  "rollscourt gardens & castlegrove blvd": null,
  "sarnia rd &wonderland rd n": {
   "lat": 42.9960488,
