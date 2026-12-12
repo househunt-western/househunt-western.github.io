@@ -124,6 +124,11 @@
   "lng": -81.2589752,
   "precision": "house"
  },
+ "1093 talbot": {
+  "lat": 43.005501,
+  "lng": -81.2634556,
+  "precision": "house"
+ },
  "1095 western rd.": {
   "lat": 43.0004075,
   "lng": -81.2765259,
@@ -1102,6 +1107,11 @@
   "lng": -81.2619881,
   "precision": "house"
  },
+ "230 university crescent": {
+  "lat": 43.0101294,
+  "lng": -81.2579524,
+  "precision": "house"
+ },
  "231 rathowen": {
   "lat": 42.9907398,
   "lng": -81.2678697,
@@ -1229,6 +1239,11 @@
   "lng": -81.2852483,
   "precision": "house"
  },
+ "28 carlton ave": {
+  "lat": 43.0007431,
+  "lng": -81.2396475,
+  "precision": "house"
+ },
  "281 huron st": {
   "lat": 43.007643,
   "lng": -81.256719,
@@ -1349,6 +1364,11 @@
  "318 wharncliffe rd n": {
   "lat": 42.9947811,
   "lng": -81.266524,
+  "precision": "house"
+ },
+ "322 princess ave": {
+  "lat": 42.989631,
+  "lng": -81.2450866,
   "precision": "house"
  },
  "325 wharncliffe rd n": {
