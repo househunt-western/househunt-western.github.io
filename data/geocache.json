@@ -945,6 +945,11 @@
   "lng": -81.263559,
   "precision": "house"
  },
+ "210 bernard ave": {
+  "lat": 43.011926,
+  "lng": -81.2631334,
+  "precision": "house"
+ },
  "210 raymond ave": {
   "lat": 43.0125645,
   "lng": -81.2640182,
@@ -1446,6 +1451,11 @@
   "lng": -81.2668753,
   "precision": "house"
  },
+ "36 essex st": {
+  "lat": 42.9949177,
+  "lng": -81.268645,
+  "precision": "house"
+ },
  "36 essex street": {
   "lat": 42.9949177,
   "lng": -81.268645,
@@ -1484,6 +1494,11 @@
  "38 beaufort st": {
   "lat": 42.9955081,
   "lng": -81.2648311,
+  "precision": "house"
+ },
+ "388 central ave": {
+  "lat": 42.9924496,
+  "lng": -81.2435537,
   "precision": "house"
  },
  "392 dufferin ave.": {
