@@ -508,6 +508,11 @@
   "precision": "house"
  },
  "15 stirrup court": null,
+ "15 yale st": {
+  "lat": 42.9947497,
+  "lng": -81.2458,
+  "precision": "house"
+ },
  "150 mill street": {
   "lat": 42.9920308,
   "lng": -81.2547017,
@@ -536,6 +541,11 @@
  "152 regent st.": {
   "lat": 43.004698,
   "lng": -81.262689,
+  "precision": "house"
+ },
+ "152 walmer gardens": {
+  "lat": 42.9936949,
+  "lng": -81.2861895,
   "precision": "house"
  },
  "152 wilson": {
@@ -933,6 +943,11 @@
  "202 sydenham": {
   "lat": 42.9963613,
   "lng": -81.2546968,
+  "precision": "house"
+ },
+ "206 central avenue": {
+  "lat": 42.9906055,
+  "lng": -81.2510915,
   "precision": "house"
  },
  "206 rathowen street": {
@@ -1631,6 +1646,11 @@
   "lng": -81.2697126,
   "precision": "house"
  },
+ "51 beaufort street": {
+  "lat": 42.9953858,
+  "lng": -81.2658845,
+  "precision": "house"
+ },
  "51 st. george street": {
   "lat": 42.9914874,
   "lng": -81.2537211,
@@ -1739,6 +1759,11 @@
  "596 waterloo street": {
   "lat": 42.9919377,
   "lng": -81.2455219,
+  "precision": "house"
+ },
+ "6 rollingwood circle": {
+  "lat": 43.0008045,
+  "lng": -81.2884881,
   "precision": "house"
  },
  "60 beaufort st.": {
@@ -2049,6 +2074,11 @@
   "lng": -81.2631658,
   "precision": "house"
  },
+ "895 richmond st": {
+  "lat": 43.0001654,
+  "lng": -81.2557696,
+  "precision": "house"
+ },
  "9 oxford street east": {
   "lat": 43.0080122,
   "lng": -81.2105008,
@@ -2151,6 +2181,7 @@
  },
  "argyle st and empress ave": null,
  "argyle street & empress avenue": null,
+ "beaufort st & western rd": null,
  "broughdale ave": {
   "lat": 43.0086985,
   "lng": -81.2589092,
@@ -2192,6 +2223,7 @@
  "summit ave&oxford st w": null,
  "upper - 62 gunn street": null,
  "western rd & essex st": null,
+ "western rd & oxford st": null,
  "western road & sarnia road": {
   "lat": 43.0019212,
   "lng": -81.2772605,
@@ -2205,6 +2237,7 @@
  "wharncliffe rd & oxford st": null,
  "wharncliffe rd n & paul st": null,
  "wharncliffe rd n&western rd": null,
+ "wharncliffe rd&western rd": null,
  "wyatt st. & wharncliffe rd. s.": null,
  "wyatt street & wharncliffe road south": null
 }
