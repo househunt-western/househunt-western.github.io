@@ -44,6 +44,24 @@
       "available": "2027-05-01",
       "marker": "795|2027-05-01",
       "rejected_on": "2026-11-26"
+    },
+    "63661": {
+      "reasons": [
+        "6.49 km away"
+      ],
+      "price": 795,
+      "available": "2027-05-01",
+      "marker": "795|2027-05-01",
+      "rejected_on": "2026-12-23"
+    },
+    "63489": {
+      "reasons": [
+        "7.2 km away"
+      ],
+      "price": 795,
+      "available": "2027-05-01",
+      "marker": "795|2027-05-01",
+      "rejected_on": "2026-12-23"
     }
   }
 }
